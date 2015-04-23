@@ -15,4 +15,4 @@ Lots!
 
 === !fortune ===
 
-This displays a random quote or joke based on the [http://en.wikipedia.org/wiki/Fortune_%28Unix%29|UNIX fortune command].
+This displays a random quote or joke based on the [http://en.wikipedia.org/wiki/Fortune_%28Unix%29 UNIX fortune command].
