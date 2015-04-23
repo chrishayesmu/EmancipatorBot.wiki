@@ -15,4 +15,8 @@ Lots!
 
 === !fortune ===
 
-This displays a random quote or joke based on the [http://en.wikipedia.org/wiki/Fortune_%28Unix%29 UNIX fortune command].
+This displays a random quote or joke based on the [http://en.wikipedia.org/wiki/Fortune_%28Unix%29 UNIX fortune command]. It's preconfigured to only use the "offensive" dictionary, which apparently means anything that might offend anyone, anywhere.
+
+=== !help ===
+
+This just displays a link back to this page.
