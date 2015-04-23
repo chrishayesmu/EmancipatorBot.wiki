@@ -13,7 +13,7 @@ It also has a bunch of commands built in that you can use. You can invoke comman
 
 The full list is below.
 
-If you see a command with syntax like <code>!command ''arg1''</code>, that means you can provide an argument to the command when you use it. If the argument is wrapped in brackets, as in <code>!command ''[arg1]''</code>, that means that the argument is optional. Commands will explain below what their arguments do and what the default behavior is for optional arguments.
+If you see a command with syntax like <code>!command arg1</code>, that means you can provide an argument to the command when you use it. If the argument is wrapped in brackets, as in <code>!command [arg1]</code>, that means that the argument is optional. Commands will explain below what their arguments do and what the default behavior is for optional arguments.
 
 === !fortune ===
 
