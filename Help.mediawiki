@@ -1,3 +1,18 @@
-== How do I use EmancipatorBot? ==
+== What does EmancipatorBot do? ==
 
-You don't. It's still being written. Go away.
+EmancipatorBot can do some things on its own. For example, it will automatically watch for auto-wooters, and warn you if a song is being played that's still in the DJ history. (It doesn't actually do these yet don't listen)
+
+It also has a bunch of commands built in that you can use. You can invoke commands by entering <code>!command</code> in chat. Some commands also support arguments - you can read about those below.
+
+== What will EmancipatorBot do automatically? ==
+
+* Auto-woot detection: calls out people in chat if they woot within 2 seconds of a song starting
+* Repeat detection: mentions in chat if a song comes on that's already been played within the last 2 hours
+
+== What commands can I use? ==
+
+Lots!
+
+=== !fortune ===
+
+This displays a random quote or joke based on the [http://en.wikipedia.org/wiki/Fortune_%28Unix%29|UNIX fortune command].
