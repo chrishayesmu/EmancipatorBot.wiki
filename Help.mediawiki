@@ -23,3 +23,7 @@ This displays a random quote or joke based on the [http://en.wikipedia.org/wiki/
 === !help ===
 
 This just displays a link back to this page.
+
+=== !stats ===
+
+Displays some stats about the user who ran the command, related to their DJing and voting history.
