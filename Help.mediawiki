@@ -8,7 +8,7 @@ It also has a bunch of commands built in that you can use. You can invoke comman
 
 * Auto-woot detection: calls out people in chat if they woot within 2 seconds of a song starting.
 * Fixing "bug.dj": the bot can tell when a song is supposed to end but hasn't, and can be configured to automatically skip these songs.
-* HOOTING THE FUCK UP: self-explanatory
+* HOOTING THE FUCK UP: as needed
 * Identifying mehhed songs: calls out in chat when a song has passed the 25%-of-the-room-is-mehhing threshold. Can be configured to automatically skip these songs. The DJ does not get restored to the top of the wait list.
 * Repeat detection: mentions in chat if a song comes on that's already been played within the last 2 hours. Can be configured to automatically skip these songs and restore the DJ to the top of the wait list.
 
