@@ -7,6 +7,8 @@ It also has a bunch of commands built in that you can use. You can invoke comman
 == What will EmancipatorBot do automatically? ==
 
 * Auto-woot detection: calls out people in chat if they woot within 2 seconds of a song starting.
+* Fixing "bug.dj": the bot can tell when a song is supposed to end but hasn't, and can be configured to automatically skip these songs.
+* HOOTING THE FUCK UP: self-explanatory
 * Identifying mehhed songs: calls out in chat when a song has passed the 25%-of-the-room-is-mehhing threshold. Can be configured to automatically skip these songs. The DJ does not get restored to the top of the wait list.
 * Repeat detection: mentions in chat if a song comes on that's already been played within the last 2 hours. Can be configured to automatically skip these songs and restore the DJ to the top of the wait list.
 
@@ -15,6 +17,17 @@ It also has a bunch of commands built in that you can use. You can invoke comman
 The full list is below. (If you're interested in seeing the source for these, [https://github.com/chrishayesmu/EmancipatorBot/tree/master/commands it's all here].)
 
 If you see a command with syntax like <code>!command arg1</code>, that means you can provide an argument to the command when you use it. If the argument is wrapped in brackets, as in <code>!command [arg1]</code>, that means that the argument is optional. Commands will explain below what their arguments do and what the default behavior is for optional arguments.
+
+== !btfo ===
+
+Lets somebody know how btfo they are by printing:
+
+```
+B T F O
+T
+F
+O
+```
 
 === !fortune ===
 
