@@ -4,6 +4,10 @@ EmancipatorBot can do some things on its own. For example, it will automatically
 
 It also has a bunch of commands built in that you can use. You can invoke commands by entering <code>!command</code> in chat. Some commands also support arguments - you can read about those below.
 
+== I have an idea for the bot! ==
+
+You can [https://github.com/chrishayesmu/EmancipatorBot/issues file an issue] if there's something you want to see the bot do.
+
 == What will EmancipatorBot do automatically? ==
 
 * Auto-woot detection: calls out people in chat if they woot within 2 seconds of a song starting.
