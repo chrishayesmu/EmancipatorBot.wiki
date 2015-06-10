@@ -41,6 +41,10 @@ This displays a random quote or joke based on the [http://en.wikipedia.org/wiki/
 
 This just displays a link back to this page.
 
+=== !meme ===
+
+This displays one of the bot's many [https://github.com/chrishayesmu/EmancipatorBot/blob/master/commands/data/memes.json memes], which right now are all just images. The memes are chosen at random, but the distribution is not uniform, so some memes may appear more often than others.
+
 === !stats ===
 
 Displays some stats about the user who ran the command, related to their DJing and voting history.
