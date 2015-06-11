@@ -45,6 +45,6 @@ This just displays a link back to this page.
 
 This displays one of the bot's many [https://github.com/chrishayesmu/EmancipatorBot/blob/master/commands/data/memes.json memes], which right now are all just images. The memes are chosen at random, but the distribution is not uniform, so some memes may appear more often than others.
 
-=== !stats ===
+=== !stats [name] ===
 
-Displays some stats about the user who ran the command, related to their DJing and voting history.
+Displays some stats about a user, related to their DJing and voting history. If a name is provided, it's run for that user; otherwise it's run for whoever used !stats. Names can be provided with the mention "@" in front, so you can both ping somebody and run their stats (or you can just use auto-complete to type).
