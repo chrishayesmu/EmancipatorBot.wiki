@@ -45,6 +45,10 @@ This displays a random quote or joke based on the [http://en.wikipedia.org/wiki/
 
 This just displays a link back to this page.
 
+=== !hype ===
+
+If there's something to get hyped about, helps you hype up. This has to be configured with events periodically (e.g. SGDQ, EVO, E3, etc).
+
 === !meme ===
 
 This displays one of the bot's many [https://github.com/chrishayesmu/EmancipatorBot/blob/master/commands/data/memes.json memes], which right now are all just images. The memes are chosen at random, but the distribution is not uniform, so some memes may appear more often than others.
