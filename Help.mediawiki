@@ -45,6 +45,10 @@ This just displays a link back to this page.
 
 This displays one of the bot's many [https://github.com/chrishayesmu/EmancipatorBot/blob/master/commands/data/memes.json memes], which right now are all just images. The memes are chosen at random, but the distribution is not uniform, so some memes may appear more often than others.
 
+=== !roll [num1 [num2]] ===
+
+If given no arguments, rolls a random number from 1 to 100. If only <code>num1 is provided, rolls from 1 to <code>num1</code>. If both <code>num1</code> and <code>num2</code> are provided, rolls from <code>num1</code> to <code>num2</code>.
+
 === !stats [name] ===
 
 Displays some stats about a user, related to their DJing and voting history. If a name is provided, it's run for that user; otherwise it's run for whoever used !stats. Names can be provided with the mention "@" in front, so you can both ping somebody and run their stats (or you can just use auto-complete to type).
