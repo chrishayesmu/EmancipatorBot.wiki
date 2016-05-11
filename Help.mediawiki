@@ -47,7 +47,7 @@ This displays one of the bot's many [https://github.com/chrishayesmu/Emancipator
 
 === !roll [num1 [num2]] ===
 
-If given no arguments, rolls a random number from 1 to 100. If only <code>num1 is provided, rolls from 1 to <code>num1</code>. If both <code>num1</code> and <code>num2</code> are provided, rolls from <code>num1</code> to <code>num2</code>.
+If given no arguments, rolls a random number from 1 to 100. If only <code>num1</code> is provided, rolls from 1 to <code>num1</code>. If both <code>num1</code> and <code>num2</code> are provided, rolls from <code>num1</code> to <code>num2</code>.
 
 === !stats [name] ===
 
