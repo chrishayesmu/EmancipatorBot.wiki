@@ -53,9 +53,13 @@ If there's something to get hyped about, helps you hype up. This has to be confi
 
 This displays one of the bot's many [https://github.com/chrishayesmu/EmancipatorBot/blob/master/commands/data/memes.json memes], which right now are all just images. The memes are chosen at random, but the distribution is not uniform, so some memes may appear more often than others.
 
-=== !roll [num1 [num2]] ===
+=== !roll [num1] [num2] ===
 
 If given no arguments, rolls a random number from 1 to 100. If only <code>num1</code> is provided, rolls from 1 to <code>num1</code>. If both <code>num1</code> and <code>num2</code> are provided, rolls from <code>num1</code> to <code>num2</code>.
+
+=== !rollmany numDice [num1] [num2] ===
+
+Similar to <code>!roll</code>, except that you can roll several dice at once using the <code>numDice</code> argument. You cannot roll more than 6 dice at once.
 
 === !stats [name] ===
 
